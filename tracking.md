@@ -12,7 +12,9 @@ By itself, Google Analytics can only give a loose answer to these questions. We 
 
 ##UTM Markers
 
-A solution is to add UTM parameters to every link that we share. These are automatically parsed by Analytics and allow us to filter and aggregate vistors by the campaign, 
+A solution is to add UTM parameters to every link that we share. These are automatically parsed by Analytics and allow us to filter and aggregate vistors by the campaign, the content and where the link was shared.
+
+
 
 
 
