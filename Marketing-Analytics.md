@@ -28,7 +28,7 @@ Images work well on twitter and facebook. So we decide to share this image on bo
 
 ![](http://i.imgur.com/hNsGnWY.png)
 
-To create a utm link we enter parameters to distinguish the link from links distributed elsewhere
+To create a utm link we enter parameters to distinguish the link from other links distributed elsewhere
 
 | Parameter | Usage                                                                                                                                                                                                                                      |
 |-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
