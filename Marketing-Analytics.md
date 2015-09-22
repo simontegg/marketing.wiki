@@ -25,14 +25,20 @@ Let's say we wish to share the following piece of content:
 Images work well on twitter and facebook. So we decide to share this image on both of these channels. Let's create a utm link to pair with our image using the [Dev Academy UTM Link Builder](https://docs.google.com/spreadsheets/d/1UvPmI2jdDonCnUGiN-XkIMkCXdwExKJNBTM17U7QwFg/edit?userstoinvite=Simon.Tegg@enspiral.com&ts=56009a91&actionButton=1#gid=0)
 
 To create a utm link we enter parameters to distinguish the link from others.
+
 | Parameter | Usage                                                                                                                                                                                                                                      |
 |-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| campaign  | The name of the campaign. You may run multiple campaigns sequentially or simultaneously and this parameter distinguishes them.                                                                                                                                                                                     |
-| source    | the specific channel where the link will be shared. E.g facebook, twitter, newsletter etc.                                                                                                                                                  |
-| medium    | a higher level aggregate of the channel. E.g social, email, paid-ad.                                                                                                                                                                        |
-| content   | the name of the content. In this case I have called the image "welcome-image".                                                                                                                                                                    |
-| term      | Usually used for cost-per-click ads targeted at specific search terms. Sometimes you might pair an image with different text or blog-posts with different headlines and see which performs better. Use this prameter to distinguish these links. |
+| campaign  | The name of the campaign.                                                                                                                                                                                                                  |
+| source    | the specific channel where the link will be shared. E.g facebook, twitter, newsletter etc.                                                                                                                                                 |
+| medium    | a higher level aggregate of the channel. E.g social, email, paid-ad                                                                                                                                                                        |
+| content   | the name of the content.                                                                                                                                                              |
+| term      | Usually used for cost-per-click ads targeted at specific search terms. Sometimes you might pair an image with different text or blog-posts with different headlines and see which performs better. Use this prameter to distinguish these if needed. |
 
 ![](http://i.imgur.com/OBx3pZX.png)
 
-We want to link back to the main website so that goes in "Website URL" column. The current campaign is "Join the Future" so we enter that in the "Campaign" column. We create separate links for facebook and twitter in the "Source" column. By tagging with "social" in the "Medium" we will be able to make broader comparisons about how our campaign is performing,
+We want to link back to the main website so that goes in "Website URL" column. The current campaign is "Join the Future" so we enter that in the "Campaign" column. We create separate links for facebook and twitter in the "Source" column. By tagging with "social" in the "Medium" we will be able to make broader comparisons about how our campaign is performing across channel aggregates. We'll use the "Content" column to identify the particular piece of content. In this case I have called the image "welcome-image". We could also use the "Term" column to do this but its optional and we don't need to. We now have two links in the final column to pair with our content and track how well it performs at directing visitors to our site:
+
+```http://devacademy.co.nz/?utm_source=facebook&utm_medium=social&utm_campaign=join-the-future&utm_content=welcome-image```
+
+```http://devacademy.co.nz/?utm_source=twitter&utm_medium=social&utm_campaign=join-the-future&utm_content=welcome-image```
+
