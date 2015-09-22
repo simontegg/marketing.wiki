@@ -38,9 +38,9 @@ To create a utm link we enter parameters to distinguish the link from others.
 
 We want to link back to the main website so that goes in "Website URL" column. The current campaign is "Join the Future" so we enter that in the "Campaign" column. We create separate links for facebook and twitter in the "Source" column. By tagging with "social" in the "Medium" we will be able to make broader comparisons about how our campaign is performing across channel aggregates. We'll use the "Content" column to identify the particular piece of content. In this case I have called the image "welcome-image". We could also use the "Term" column to do this but its optional and we don't need to. We now have two links in the final column to pair with our content and track how well it performs at directing visitors to our site:
 
-*http://devacademy.co.nz/?utm_source=facebook&utm_medium=social&utm_campaign=join-the-future&utm_content=welcome-image*
+```http://devacademy.co.nz/?utm_source=facebook&utm_medium=social&utm_campaign=join-the-future&utm_content=welcome-image```
 
 and 
 
-*http://devacademy.co.nz/?utm_source=twitter&utm_medium=social&utm_campaign=join-the-future&utm_content=welcome-image*
+```http://devacademy.co.nz/?utm_source=twitter&utm_medium=social&utm_campaign=join-the-future&utm_content=welcome-image```
 
