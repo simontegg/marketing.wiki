@@ -1,6 +1,6 @@
 #Priorities:
 
-##\#1 Link Building. Articles and blog-posts written about us by others.
+##\#1 Link Building. Articles and blog-posts written offsite.
 
 The gift that keeps on giving. Articles stick around on the web for years delivering referral visitors and boosting search ranking positions. Social media posts last for hours. Visitors arrive primed with social proof.
 
