@@ -1,8 +1,10 @@
 
 
-1. [Setting up analytics](setting-up-analytics)
+[Marketing Analytics](Marketing-Analytics)
 
-2. [Tracking marketing effectiveness](marketing analytics)
+[Content Strategy](Content-Strategy)
+
+[Content Categories](Content-Categories)
 
  
 
