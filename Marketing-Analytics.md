@@ -10,7 +10,7 @@ Questions we might ask include:
 
 ## Organic vs Direct Marketing
 
-By itself, Google Analytics can only give a loose answer to the above questions. We can track where visitors have arrived from but we do not know if this was *organic* -someone else shared a link to DevAcademy or if visitors came through our own efforts. Roughly, *organic visitors* reflect the general strength of the brand and word of mouth, while 
+By itself, Google Analytics can only give a loose answer to the above questions. We can track where visitors have arrived from but we do not know if this was *organic* -someone else shared a link to DevAcademy or if visitors came through our own efforts. 
 
 ##UTM Markers
 
