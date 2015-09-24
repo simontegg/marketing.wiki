@@ -1,4 +1,4 @@
-#Valuable Content (50%?) 
+#Valuable Content (50%?) -from others if we don't have any
 ### The Deep Think-Piece 
 ### The How-to Guide
 ### A Personal Journey
