@@ -44,6 +44,10 @@ and
 
 `http://devacademy.co.nz/?utm_source=twitter&utm_medium=social&utm_campaign=join-the-future&utm_content=welcome-image`
 
+Buffer is automatically set up to shorten links with our bit.ly account. If you don't use buffer, sign into bit.ly with the DevAcademy twitter account and paste to make the link friendlier.
+
+##Parameter Usage
+
 Its important to keep the parameters consistent for Dev Academy we'll use the following for now:
 
 | Parameter | Examples                                                                                                                                                                                                                  |
