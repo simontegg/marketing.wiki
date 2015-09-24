@@ -1,4 +1,4 @@
-Priorities:
+#Priorities:
 
 ##\#1 Link Building. Articles and blog-posts written about us by others.
 
