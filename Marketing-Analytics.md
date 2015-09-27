@@ -3,20 +3,20 @@ We want more people to apply for Dev Academy and we want to understand how our m
 
 Digital marketing campaigns involve distributing **content that the audience finds valuable** to build reputation and **content that links back to the devacademy.co.nz or the blog** to funnel more potential applicants to the site and through to successful application. 
 
-Questions we might ask include:
+Questions we might want answered about our marketing efforts include:
  1. Do particlular kinds of content do a better job than others?
  2. Do particular channels (facebook, blogs, twitter, email etc) do a better job than others?
  3. [More advanced] What is the Return on Investment of marketing efforts in a particular channel? Should we cut some and focus on others?
 
 ## Organic vs Direct Marketing
 
-By itself, Google Analytics can only give a loose answer to the above questions. We can track where visitors have arrived from but we do not know if this was *organic* -someone else shared a link to DevAcademy or if visitors came through our own efforts. 
+By itself, Google Analytics can only give a fuzzy answer to the above questions. We can track where visitors have arrived from but we do not know if this was *organic* -someone else shared a link to DevAcademy or if visitors came through our own efforts. 
 
 ##UTM Markers
 
 A solution is to add UTM parameters to every link that we share. These are automatically parsed by Analytics and allow us to filter and aggregate visitors by the campaign, the shared content, and the medium through which the link was shared.
 
-## Example
+# Example
 
 Let's say we wish to share the following piece of content:
 
@@ -48,16 +48,23 @@ Buffer is automatically set up to shorten links shared to twitter with our bit.l
 
 ![](http://i.imgur.com/lzNbGWI.png)
 
-Now we have our friendly link ready for tracking `http://bit.ly/1gQz0PE`. 
-
-We can now embed it in a facebook post:
+Now we have our friendly link ready for tracking `http://bit.ly/1gQz0PE` and we can now embed it in a facebook post:
 
 ![](http://i.imgur.com/FSjdeZI.png)
+
+## Analytics
 
 Checking our google analytics the next day we can drill down to see how effective this content has been. Select Acquisition > All Campaigns then `join-the-future` we see:
 
 ![](http://i.imgur.com/fHKc4LS.png)
 
+3 people each on  facebook and twitter have clicked links in the `join-the-future` campaign through to DevAcademy! Unfortunately none submitted an application. This is only the very start of the campaign so we shouldn't be disappointed.
+
+We can also select `Ad Content` to see how the Believe Image performed:
+
+![](http://i.imgur.com/SZJiF4W.png)
+
+![](http://i.imgur.com/03U4TZx.png)
 
 
 
