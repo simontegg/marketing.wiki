@@ -50,9 +50,13 @@ Buffer is automatically set up to shorten links shared to twitter with our bit.l
 
 Now we have our friendly link ready for tracking `http://bit.ly/1gQz0PE`. 
 
-We can now embed it in a facebook post
+We can now embed it in a facebook post:
 
 ![](http://i.imgur.com/FSjdeZI.png)
+
+Checking our google analytics the next day we can drill down to see how effective this content has been. Select Acquisition > All Campaigns then `join-the-future` we see:
+
+![](http://i.imgur.com/fHKc4LS.png)
 
 
 
